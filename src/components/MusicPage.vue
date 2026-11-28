@@ -2,6 +2,7 @@
 // Base works page. Used as-is it's the All page; JazzPage / OrchestralPage / FakebookPage
 // wrap it with their own title, songs and footer.
 import { allSongs, type Song } from '../songs'
+import { playSound } from '../sound'
 import allFooter from '../assets/Visual Elements/8.jpg' // uncropped
 
 withDefaults(defineProps<{ title?: string; songs?: Song[]; footer?: string }>(), {
@@ -10,25 +11,19 @@ withDefaults(defineProps<{ title?: string; songs?: Song[]; footer?: string }>(),
   footer: allFooter,
 })
 
-// Subpage buttons. `sound` plays on click (files live in public/); one player per sound,
-// so a repeat click restarts it instead of stacking copies. No sound = silent.
+// Subpage buttons. `sound` (a file in public/) plays on click.
 const links = [
-  { to: '/music/jazz', label: 'My Jazz Works', sound: new Audio(import.meta.env.BASE_URL + 'freeform-jazz.mp3') },
-  { to: '/music/orchestral', label: 'My Orchestral Works', sound: new Audio(import.meta.env.BASE_URL + 'orchestra-hit-hq.mp3') },
-  { to: '/music/fakebook', label: 'My Fakebook', sound: new Audio(import.meta.env.BASE_URL + 'hawaiian-flower-3-spongebob-squarepants.mp3') },
-  { to: '/music', label: 'All' },
+  { to: '/music/jazz', label: 'My Jazz Works', sound: 'Jazz works.mp3' },
+  { to: '/music/orchestral', label: 'My Orchestral Works', sound: 'Orchestral works.mp3' },
+  { to: '/music/fakebook', label: 'My Fakebook', sound: 'My Fakebooks.mp3' },
+  { to: '/music', label: 'All', sound: 'All Works.mp3' },
 ]
-function play(sound?: HTMLAudioElement) {
-  if (!sound) return
-  sound.currentTime = 0
-  sound.play().catch(() => {}) // e.g. file blocked or missing; never break navigation over it
-}
 </script>
 
 <template>
   <section>
     <nav class="subnav">
-      <RouterLink v-for="link in links" :key="link.to" :to="link.to" @click="play(link.sound)">
+      <RouterLink v-for="link in links" :key="link.to" :to="link.to" @click="playSound(link.sound)">
         {{ link.label }}
       </RouterLink>
     </nav>

@@ -7,6 +7,12 @@ import rothkoCover from './assets/covers/rothko.jpg'
 import aoleCover from './assets/covers/aole.jpg'
 import kinabatanganCover from './assets/covers/kinabatangan.jpg'
 import kayakCover from './assets/covers/kayak.jpg'
+import birthOfFogCover from './assets/covers/birth of fog.jpg'
+import puaLililehuaCover from './assets/covers/IMG_0387.jpg'
+import asianFlowerCover from './assets/covers/Asian flower.jpg'
+import bayonetCover from './assets/covers/Bayonet Treatues.jpg'
+import toysCover from './assets/covers/Toys to Testify.jpg'
+import edgeCover from './assets/covers/Edge of the Knife.jpg'
 
 // public/ files: '/' in dev, '/RoganKahalePortfolio/' on GitHub Pages
 const base = import.meta.env.BASE_URL
@@ -27,7 +33,7 @@ export const jazzSongs: Song[] = [
     pdf: base + 'JazzPIeces/ExaltationStTheresa.pdf',
   },
   {
-    title: 'Birth of Fog',
+    title: 'Birth of Fog', image: birthOfFogCover,
     description:
       'After the Inuit story of the Birth of Fog, as collected and published by Lawrence Millman.\nDur. C.A. 12-14 mins',
     pdf: base + 'JazzPIeces/BirthOfFog.pdf',
@@ -44,19 +50,19 @@ export const jazzSongs: Song[] = [
     pdf: base + 'JazzPIeces/Paoakalani SCORE.pdf',
   },
   {
-    title: 'Pua Lililehua',
+    title: 'Pua Lililehua', image: puaLililehuaCover,
     description:
       "The mo'olelo of O'hia and Lehua tells us of a young couple, split apart by the capricious wrath of a god, only to be brought together once again in perpetuity- upon the branches of the O'hia tree.\nDur. C.A. 3 mins",
     pdf: base + 'JazzPIeces/Pua Lililehua SCORE.pdf',
   },
   {
-    title: 'Asian Flower',
+    title: 'Asian Flower', image: asianFlowerCover,
     description:
       'This tune was originally by Jimmy Garrison off the album "Illumination." Yeah I changed the name. What about it?!',
     pdf: base + 'JazzPIeces/Asian Flower (V2) - .pdf',
   },
   {
-    title: 'Bayonet Treaties',
+    title: 'Bayonet Treaties', image: bayonetCover,
     description: 'Time to get angry! (and weird) Inspired by the Bayonet Constitution of 1887.',
     pdf: base + 'JazzPIeces/BT SCORE.pdf',
   },
@@ -66,12 +72,12 @@ export const jazzSongs: Song[] = [
     pdf: base + "JazzPIeces/Sparky's Cold Open (V3) - .pdf",
   },
   {
-    title: 'Toys to Testify',
+    title: 'Toys to Testify', image: toysCover,
     description: 'You brought WHAT to your jury?!?!\nDur. C.A. 3 mins',
     pdf: base + 'JazzPIeces/TOYS TO TESTIFY SCORE.pdf',
   },
   {
-    title: 'Edge of the Knife',
+    title: 'Edge of the Knife', image: edgeCover,
     description: 'Named after a movie I loved.\nDur. C.A. 6 mins',
     pdf: base + 'JazzPIeces/Edge of the Knife - .pdf',
   },

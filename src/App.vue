@@ -1,17 +1,12 @@
 <script setup lang="ts">
-// Plays when "Who?" is clicked (file lives in public/). Repeat clicks restart it.
-const reveal = new Audio(import.meta.env.BASE_URL + 'among-us-role-reveal-sound-effect.mp3')
-function playReveal() {
-  reveal.currentTime = 0
-  reveal.play().catch(() => {}) // never break navigation over a sound
-}
+import { playSound } from './sound'
 </script>
 
 <template>
   <header class="site-header">
     <RouterLink class="brand" to="/">Rogan Kahale Tinsley</RouterLink>
     <nav>
-      <RouterLink to="/" @click="playReveal">Who?</RouterLink>
+      <RouterLink to="/" @click="playSound('among-us-role-reveal-sound-effect.mp3')">Who?</RouterLink>
       <RouterLink to="/music">My works</RouterLink>
       <RouterLink to="/contact">Contact</RouterLink>
     </nav>
