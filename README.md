@@ -1,6 +1,6 @@
 # roganportfolio
 
-This website was build in 3 days, by hand, with love.
+This website was built in 3 days, by hand, with love.
 The client (rogan) said "Please make it ugly. Make it like a 90's website, like someone never used the internet before."
 I happily obliged. 
 This website utilizes Vue 3, and basic type script and CSS to hook PDF's, mp3's, and all of the art and icons. 
