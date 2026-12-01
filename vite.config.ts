@@ -5,9 +5,8 @@ import vue from '@vitejs/plugin-vue'
 import vueDevTools from 'vite-plugin-vue-devtools'
 
 // https://vite.dev/config/
-// Pages serves the site from /<repo name>/; `npm run dev` stays at /
-export default defineConfig(({ command, isPreview }) => ({
-  base: command === 'build' || isPreview ? '/RoganKahalePortfolio/' : '/',
+// Served from the root of rogankahale.org (custom domain), so base stays '/'
+export default defineConfig({
   plugins: [
     vue(),
     vueDevTools(),
@@ -17,4 +16,4 @@ export default defineConfig(({ command, isPreview }) => ({
       '@': fileURLToPath(new URL('./src', import.meta.url)),
     },
   },
-}))
+})

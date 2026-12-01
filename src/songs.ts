@@ -14,7 +14,7 @@ import bayonetCover from './assets/covers/Bayonet Treatues.jpg'
 import toysCover from './assets/covers/Toys to Testify.jpg'
 import edgeCover from './assets/covers/Edge of the Knife.jpg'
 
-// public/ files: '/' in dev, '/RoganKahalePortfolio/' on GitHub Pages
+// public/ files are served from the site root
 const base = import.meta.env.BASE_URL
 
 // Add a song = add an entry to its page's list. The All page shows every list (see allSongs).
