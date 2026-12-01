@@ -1,5 +1,15 @@
 # roganportfolio
 
+This website was build in 3 days, by hand, with love.
+The client (rogan) said "Please make it ugly. Make it like a 90's website, like someone never used the internet before."
+I happily obliged. 
+This website utilizes Vue 3, and basic type script and CSS to hook PDF's, mp3's, and all of the art and icons. 
+
+Old school HTML style, modern coding standards.
+Components are separated into each page.
+
+There are lead TS files for PDF's, descriptions, and connected music triggers when navigating the "Works" page. 
+
 This template should help get you started developing with Vue 3 in Vite.
 
 ## Recommended IDE Setup
